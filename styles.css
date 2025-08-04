@@ -1,0 +1,109 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0efe8;
+  text-align: center;
+  padding: 50px;
+  position: relative;
+}
+
+form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgb(240, 0, 0);
+  display: inline-block;
+  max-width: 320px;
+  z-index: 1;
+  position: relative;
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+}
+
+input {
+  padding: 8px;
+  width: 90%;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #8b5c2c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#contentContainer {
+  display: none;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+canvas {
+  background-color: #faf9f3;
+  border: 1px solid #ccc;
+  border-radius: 15px;
+}
+
+#sideContainer {
+  display: flex;
+  flex-direction: column;
+  max-width: 250px;
+  text-align: left;
+  font-family: 'Georgia', serif;
+  color: #5c3a21;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+#loveTimer {
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+#timerDisplay {
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: 5px;
+  word-wrap: break-word;
+}
+
+#loveMessage p {
+  margin: 5px 0;
+  line-height: 1.3em;
+  white-space: pre-line;
+}
+
+@media (max-width: 768px) {
+  #contentContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #sideContainer {
+    max-width: none;
+    text-align: center;
+  }
+}
+
+/* 🎥 VIDEO DE FONDO */
+#bgVideo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  opacity: 0.4; /* Puedes subir o bajar esto para hacerlo más o menos visible */
+}
